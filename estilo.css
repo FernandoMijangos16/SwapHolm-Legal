@@ -1,0 +1,13 @@
+/* SwapHolm's pages (GitHub Pages): a sheet of parchment on dark wood, in the game's lettering */
+:root{--tinta:#2a1608;--madera:#1a120c;--laton:#c89a40;--papel:#ecdcb4;--papel2:#e2cd9c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--madera) repeating-linear-gradient(90deg,#1f160e 0 3px,#1a120c 3px 9px);color:var(--tinta);font:17px/1.55 'Pixelify Sans',monospace;display:flex;justify-content:center;padding:32px 16px}
+main{max-width:760px;width:100%;background:var(--papel) radial-gradient(ellipse at center,var(--papel) 55%,var(--papel2));border:3px solid #3a2414;box-shadow:0 0 0 3px var(--laton),0 14px 30px rgba(0,0,0,.6);padding:28px 34px 34px;image-rendering:pixelated}
+h1{font-size:34px;margin:0 0 4px;letter-spacing:1px}
+.sub{margin:0 0 22px;color:#6a4a2a;font-size:14px}
+h2{font-size:21px;margin:26px 0 6px;border-bottom:2px dashed rgba(60,36,16,.35);padding-bottom:3px}
+ul{padding-left:22px}li{margin:4px 0}
+a{color:#7a3a10}
+.llenar{background:#ffd23a;padding:0 4px}
+nav{margin-top:28px;font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
+@media (max-width:520px){main{padding:20px 18px}h1{font-size:27px}}
